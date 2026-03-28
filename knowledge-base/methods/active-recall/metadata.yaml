@@ -1,0 +1,16 @@
+id: active-recall
+name: 主动回忆
+name_en: Active Recall
+category: memory-retention
+evidence_level: strong
+best_for:
+  - all-knowledge-types
+  - exam-preparation
+  - concept-retention
+prerequisites: []
+synergies: [spaced-repetition, interleaving, elaborative-interrogation]
+conflicts: [passive-rereading]
+learner_traits:
+  learning_stage: [beginner, intermediate, advanced]
+  knowledge_type: [declarative, conceptual]
+  time_commitment: low

@@ -1,0 +1,17 @@
+id: spaced-repetition
+name: 间隔重复
+name_en: Spaced Repetition
+category: memory-retention
+evidence_level: strong
+best_for:
+  - factual-knowledge
+  - vocabulary
+  - formulas
+  - definitions
+prerequisites: []
+synergies: [active-recall, interleaving]
+conflicts: [massed-practice]
+learner_traits:
+  learning_stage: [beginner, intermediate, advanced]
+  knowledge_type: [declarative]
+  time_commitment: low

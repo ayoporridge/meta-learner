@@ -1,0 +1,30 @@
+categories:
+  memory-retention:
+    name: 记忆巩固
+    name_en: Memory Retention
+    description: 帮助将信息从短期记忆转入长期记忆的方法
+    methods: [spaced-repetition, active-recall, interleaving]
+
+  deep-understanding:
+    name: 深度理解
+    name_en: Deep Understanding
+    description: 帮助真正理解概念而非表面记忆的方法
+    methods: [socratic-method, feynman-technique, elaborative-interrogation]
+
+  skill-building:
+    name: 技能构建
+    name_en: Skill Building
+    description: 帮助习得可执行技能的方法
+    methods: [deliberate-practice]
+
+  encoding:
+    name: 信息编码
+    name_en: Information Encoding
+    description: 帮助更有效地编码新信息的方法
+    methods: [dual-coding]
+
+  self-regulation:
+    name: 自我调节
+    name_en: Self-Regulation
+    description: 帮助管理和优化学习过程本身的方法
+    methods: [metacognition, desirable-difficulties]
